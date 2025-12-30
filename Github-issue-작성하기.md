@@ -25,25 +25,25 @@
 ## 절차
 
 1. **프로젝트의 Issues 탭으로 이동**  
-   ![Issues 탭](<img width="1864" height="647" alt="image" src="https://github.com/user-attachments/assets/59bf5f54-6cfc-4f53-9933-428773a326a5"/>)
+   <img width="1864" height="647" alt="image" src="https://github.com/user-attachments/assets/59bf5f54-6cfc-4f53-9933-428773a326a5"/>
 
 2. **New Issue 클릭** 후 이슈 작성 폼 열기  
-   ![New Issue 폼](<img width="1895" height="1465" alt="image" src="https://github.com/user-attachments/assets/040b82f2-71aa-49b4-90d5-5b4f25f40cc3"/>)
+   <img width="1895" height="1465" alt="image" src="https://github.com/user-attachments/assets/040b82f2-71aa-49b4-90d5-5b4f25f40cc3"/>
 
 3. **폼 작성**
     - **제목(Title)** (_필수_)
     - **설명(Description)** (_필수_) – 어떤 일이 발생했나요? 무엇이 필요한가요? 단계, 로그, 스크린샷을 포함하세요.
     - **담당자(Assignee(s))** (_필수_) – 이 이슈를 담당할 사람 (보통 레포지토리 유지관리자).  
-     ![담당자 지정](<img width="598" height="551" alt="image" src="https://github.com/user-attachments/assets/1f04d65b-4ec3-4ead-a91c-a3b9871b2803" />){width=300px}
+     <img width="598" height="551" alt="image" src="https://github.com/user-attachments/assets/1f04d65b-4ec3-4ead-a91c-a3b9871b2803" />
     - **레이블(Labels)** (_선택_) – 예: bug, feature, docs. `wontfix` 레이블은 유지관리자만 추가 가능합니다.  
-      ![레이블 선택](<img width="607" height="1059" alt="image" src="https://github.com/user-attachments/assets/3d818a0f-6a1e-4640-a636-f081b767486c" />){width=300px}
+      <img width="607" height="1059" alt="image" src="https://github.com/user-attachments/assets/3d818a0f-6a1e-4640-a636-f081b767486c" />
     - **유형(Type)** (_필수_) – 다음 중 선택:
         - **Bug**: 오작동 또는 예기치 않은 동작
         - **Feature**: 새로운 기능 또는 성능 개선
         - **Task**: 문서화, 리팩토링 등 기타 작업  
-          ![유형 선택](<img width="593" height="468" alt="image" src="https://github.com/user-attachments/assets/f5b824e2-2b70-43b5-8c2b-27871eca664f" />){width=300px}
+          <img width="593" height="468" alt="image" src="https://github.com/user-attachments/assets/f5b824e2-2b70-43b5-8c2b-27871eca664f" />
     - **프로젝트(Projects)** (_필수_) – 관련 프로젝트 보드에 연결.  
-      ![프로젝트 선택](<img width="593" height="468" alt="image" src="https://github.com/user-attachments/assets/7a834e91-dc77-4ec7-be15-7310dc1fed00" />){width=300px}
+      <img width="593" height="468" alt="image" src="https://github.com/user-attachments/assets/7a834e91-dc77-4ec7-be15-7310dc1fed00" />
 
 4. **Submit** 버튼을 눌러 이슈를 등록하세요. 급한 이슈의 경우 유지관리자에게 Slack으로 바로 연락하거나 말을 걸어서 알려주시면 됩니다.
 
